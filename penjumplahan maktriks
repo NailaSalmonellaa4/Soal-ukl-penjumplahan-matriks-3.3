@@ -1,0 +1,4 @@
+Program ini digunakan untuk ,emjumplahkan dua buah matriks A dan B yang ukurannya sama. Hasil akhirnya adalah matriks baru (hasil) yang berisi jumplah dari masing masing elemen matriks A dan B.
+Program menimta ukuran dan isi dua matriks 
+lalu menjumplahkan elemen elemen yang sama posisinya 
+menampilkn hasilnya dilayar 
